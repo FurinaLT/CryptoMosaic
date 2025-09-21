@@ -1,0 +1,2 @@
+# CryptoMosaic
+使用PythonPIL块状打乱加噪声混合加密图像的图像加密程序
